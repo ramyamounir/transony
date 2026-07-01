@@ -1,0 +1,39 @@
+# transony — Sony → Canon look configuration
+# ------------------------------------------------------------------------
+# Edit these values, save, and re-run the bake. No Python needed.
+# Values are Lightroom-style sliders (roughly -100..+100 unless noted).
+# Positive Hue shifts a colour band clockwise on the HSL wheel.
+# This is a chart-free approximation, not a measured match — tune to taste.
+
+[tone]
+contrast   = 6      # Canon's gentle contrast
+highlights = -18    # soft highlight roll-off (raise toward 0 if too dark)
+shadows    = 12     # open up shadows
+whites     = -6
+blacks     = 4
+vibrance   = 6
+
+# HSL — per colour band. Add/remove bands freely:
+#   bands: red, orange, yellow, green, aqua, blue, purple, magenta
+[hsl.hue]
+red    = 3
+orange = -4         # toward red = warmer, Canon-ish skin
+yellow = -6         # pull Sony's green-yellows toward orange
+green  = 12         # tame Sony's olive foliage
+aqua   = 5
+
+[hsl.saturation]
+orange = 4
+yellow = -4
+green  = -12
+aqua   = -6
+blue   = -8         # calm Sony's punchy blues
+
+[hsl.luminance]
+orange = 4
+blue   = -3
+
+# Warm tint in the highlights (Canon's warm highlight feel)
+[highlight_tint]
+warmth = 6                     # amount; 0 = off
+color  = [1.0, 0.72, 0.42]     # RGB direction of the warm tint
